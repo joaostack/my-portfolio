@@ -152,8 +152,8 @@ function Home() {
             Mello Falcão<span>.</span>
           </h1>
           <p>
-            Estudo Ciência da Computação por conta própria. Crio projetos em C#
-            e escrevo sobre sistemas, redes e segurança.
+            Estudo Ciência da Computação por conta própria. Crio projetos em diversas linguagens
+            e também as vezes escrevo sobre sistemas, redes e segurança.
           </p>
           <div className="actions">
             <a className="button" href="#projetos">
